@@ -70,13 +70,13 @@ If you're also starting from zero, you're not alone.
 Let's learn together. 🌱
 
 ---
-
+<!---
 ## 🌐 Let's connect
 
 [![Email](https://img.shields.io/badge/Email-norainfahira%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:norainfahira@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-norainfahira-0077B5?logo=linkedin)](https://linkedin.com/in/norainfahira)
 [![Website](https://img.shields.io/badge/Website-norainfahira.github.io-4285F4?logo=googlechrome&logoColor=white)](https://norainfahira.github.io)
-
+--->
 ---
 
 *Last update: May 2026*  
