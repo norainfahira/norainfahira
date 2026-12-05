@@ -39,6 +39,9 @@
 - **Emcee** — Protocol Unit, PERSAKA AGM 2026
   - 19 June 2026
 
+- **Committee Member** — Special Tasks Unit, Bintang Universe UTM
+  - 17 October 2026
+
 ---
 
 ## 📘 Currently Learning (2026/2027)
