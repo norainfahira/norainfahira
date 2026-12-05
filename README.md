@@ -9,16 +9,16 @@
 ## 🌿 About Me
 - 👩‍💻 Computer Science (Data Engineering) student @ UTM
 - 🌱 Trying my best to improve every day  
-- 🚀 Currently enjoying : C++ and understanding how computers really work
-- 💡 My goal : Build a strong foundation, grow step by step
-- 📜 Life quote : *"Every error is a lesson."*
+- 🚀 Currently enjoying: C++ and understanding how computers really work
+- 💡 My goal: Build a strong foundation, grow step by step
+- 📜 Life quote: *"Every error is a lesson."*
 
 ---
 
 ## 🧠 Familiar With
-🟢 **Basics of :** C++ • HTML • Git/GitHub  
-🟡 **Currently exploring :** System Design • HCI Principles  
-🔵 **Tools I've used :** VS Code • GitHub • Visual Studio • R Programming
+🟢 **Basics of:** C++ • HTML • Git/GitHub  
+🟡 **Currently exploring:** System Design • HCI Principles  
+🔵 **Tools I've used:** VS Code • GitHub • Visual Studio • R Programming
 
 ---
 
@@ -34,7 +34,7 @@
 
 ---
 
-## 📘 Currently Learning (202620271)
+## 📘 Currently Learning (2026/2027)
 - 🛠️ [SECP3204 - Software Engineering (WBL)](https://github.com/norainfahira/Year2DegreeMaterials/tree/main/SEMESTER%203/SECP3204%20-%20Software%20Engineering%20(WBL))
 - 🗃️ [SECP2523 - Database (WBL)](https://github.com/norainfahira/Year2DegreeMaterials/tree/main/SEMESTER%203/SECP2523%20-%20Database%20(WBL))
 - 🖥️ [SECP3723 - System Development Technology (WBL)](https://github.com/norainfahira/Year2DegreeMaterials/tree/main/SEMESTER%203/SECP3723%20-%20System%20Development%20Technology%20(WBL))
@@ -79,5 +79,5 @@ Let's learn together. 🌱
 --->
 ---
 
-*Last update: May 2026*  
+*Last update: December 2026*  
 *This README will grow as I do.*
