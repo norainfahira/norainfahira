@@ -43,7 +43,7 @@
   - 17 October 2026
 
 - **Person-in-Charge (PIC)** — Mobile Legends, Activity Unit, SUSKOM 2026
-  - 10–12 December 2026
+  - 10 – 12 December 2026
 
 ---
 
